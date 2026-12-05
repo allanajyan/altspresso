@@ -40,7 +40,7 @@ Choose Gemini, OpenRouter, Groq, OpenAI, Claude, Grok or Mistral AI in Settings.
 
 ## How to install
 
-1. [Download the source ZIP](https://github.com/allanajyan/altspresso/archive/refs/heads/main.zip) (development version).
+1. [Download Altspresso v0.6.7 ZIP](https://github.com/allanajyan/altspresso/archive/refs/heads/download-v0.6.7.zip) (development preview).
 2. In WordPress, go to **Plugins → Add New → Upload Plugin** and upload the ZIP.
 3. Activate Altspresso.
 4. Custom mode is ready immediately. Open **Altspresso → Settings** if you want to customize templates or enable AI.
