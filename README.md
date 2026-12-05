@@ -3,7 +3,7 @@
 **Your little WordPress media SEO assistant.**  
 *Less typing. More sipping.*
 
-A free, open-source plugin from the [Promptuccino](https://promptuccino.com/) café.
+A free, open-source plugin from the [Promptuccino](https://promptuccino.com/altspresso/) café.
 
 ## So... why does this exist?
 
