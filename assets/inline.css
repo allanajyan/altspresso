@@ -1,0 +1,24 @@
+.msa-inline-box{box-sizing:border-box;border:1px solid #dfc9b4;border-radius:12px;background:#fffaf4;padding:12px;margin:10px 0;width:100%;clear:both;color:#49352b}
+.msa-inline-box .msa-inline-row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.msa-inline-box .msa-inline-heading{display:flex;align-items:baseline;gap:4px 10px;flex:1 1 160px;flex-wrap:wrap;min-width:0}
+.msa-inline-box .msa-inline-head{font-family:Georgia,serif;font-weight:700;font-size:20px;line-height:1.2;margin:0;color:#49352b}
+.msa-inline-box .msa-inline-tagline{font-size:12px;line-height:1.4;color:#79563f}
+.msa-inline-box .msa-inline-generate.button{background:#79563f;border:1px solid #79563f;color:#fff!important;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:32px;padding:4px 10px;line-height:1.4;box-shadow:none;flex-shrink:0}
+.msa-inline-box .msa-inline-generate.button:hover,.msa-inline-box .msa-inline-generate.button:focus{background:#63452f;color:#fff!important;border-color:#63452f}
+.msa-inline-box .msa-inline-generate.button:disabled{opacity:.6;cursor:wait}
+.msa-inline-box .msa-inline-generate .msa-inline-coffee{display:block;flex:none;width:16px;height:16px;color:#fff!important;stroke:#fff!important}
+.msa-inline-box .msa-inline-tip{font-size:11px;line-height:1.45;margin:6px 0 0;color:#79563f;overflow-wrap:anywhere}
+.msa-inline-box .msa-inline-tip a{color:#674634;text-decoration:underline}
+.msa-inline-box .msa-inline-status:empty{display:none}
+.msa-inline-box .msa-inline-status{margin:5px 0 0;font-size:11px;line-height:1.4;color:#67584c}
+.msa-inline-box .msa-inline-status.msa-error{color:#9b2929}
+
+.msa-inline-box .msa-inline-rename{margin:7px 0 0;font-size:12px}
+.msa-inline-box .msa-inline-rename summary{cursor:pointer;color:#674634;font-weight:600;display:list-item;width:fit-content}
+.msa-inline-box .msa-rename-row{display:flex;align-items:center;gap:5px;margin-top:7px}
+.msa-inline-box .msa-rename-name{flex:1 1 80px;min-width:0;width:0;border:1px solid #c9af98;border-radius:7px;padding:4px 7px;font-size:12px}
+.msa-inline-box .msa-rename-extension{flex:none;color:#79563f;font-size:11px}
+.msa-inline-box .msa-rename-save.button{border:1px solid #b89578;color:#674634;background:#fffaf4;border-radius:7px;min-height:30px;padding:2px 9px}
+.msa-inline-box .msa-rename-note,.msa-inline-box .msa-rename-status{font-size:11px;line-height:1.4;color:#79563f;margin:4px 0 0}
+.msa-inline-box .msa-rename-status:empty{display:none}
+.msa-inline-box .msa-rename-status.msa-error{color:#9b2929}
