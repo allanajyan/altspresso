@@ -68,7 +68,7 @@ Edit filenames directly in the Bulk Brewing table, select the changed images, th
 - AI mode sends supported image data and a prompt to the selected provider. API keys are stored server-side in WordPress options, not encrypted at rest.
 - Bulk Brewing supports custom templates or opt-in AI, one image at a time. The native Media Library list bulk action remains local.
 - Rename local image files from attachment details. Old files remain on disk to preserve existing URLs; this uses extra storage. Offloaded media and edited-image backups are not supported.
-- Current version: **0.6.7: development preview**, not yet a tested production release.
+- Current version: **0.7.0: development preview**, not yet a tested production release.
 
 See [readme.txt](readme.txt) for detailed documentation, external service disclosures and changelog. See the external services section of readme.txt for provider-specific terms and privacy information.
 
@@ -87,3 +87,7 @@ No pressure. No locked features. No plugin subscription.
 GPL v2 or later, as declared by the plugin. See [LICENSE](LICENSE).
 
 Made with caffeine, curiosity and too many open tabs. A Promptuccino product.
+
+## Image Optimization
+
+Enable Image Optimization in Altspresso Settings to convert eligible new JPEG and PNG uploads to WebP on your own server. Choose 50-100% quality (85% default). Conversion is off by default and runs independently of AI and metadata automation. Existing media is unchanged. Animated PNG and other formats are skipped. The converter retains originals by default, using additional disk space; retained copies are not automatically deleted with attachments. If you disable retention, original new uploads are removed only after a smaller valid WebP is produced. Conversion may remove embedded metadata or change color profiles. Back up important images. Conversion requires WebP support and is limited to 25 MB and 24 megapixels per image. Unsupported, larger or failed outputs fall back to the original upload.
