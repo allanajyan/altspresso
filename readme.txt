@@ -3,7 +3,7 @@ Contributors: allanajyan
 Tags: alt text, image seo, media library, accessibility, ai
 Requires at least: 6.0
 Requires PHP: 7.4
-Stable tag: 0.7.1
+Stable tag: 0.8.0
 Donate link: https://buymeacoffee.com/thegeeklygal
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -37,6 +37,9 @@ Did I save you a tiny bit of sanity? If you feel like supporting my habit of tur
 == Image Optimization ==
 Enable Image Optimization in Altspresso Settings to convert eligible new JPEG and PNG uploads to WebP on your own server. Choose 50-100% quality (85% default). Conversion is off by default and runs independently of AI and metadata automation. Existing media is unchanged. Animated PNG and other formats are skipped. The converter retains originals by default, using additional disk space; retained copies are not automatically deleted with attachments. If you disable retention, original new uploads are removed only after a smaller valid WebP is produced. Conversion may remove embedded metadata or change color profiles. Back up important images. Conversion requires WebP support and is limited to 25 MB and 24 megapixels per image. Unsupported, larger or failed outputs fall back to the original upload.
 
+== Bulk Optimization ==
+Bulk Optimization converts eligible existing local JPEG and PNG attachments and their registered thumbnails to WebP one at a time. Open Altspresso > Bulk Optimization for the built-in guide, filters, quality control, progress and Restore Original action. Existing attachment IDs and SEO text are preserved. Original files and thumbnails are always retained; older embedded URLs still serve the old format. Restoration is available only when attachment paths and metadata have not changed since conversion. Restoring also retains WebP files to protect newer URLs. This reduces primary image file size, not disk usage. Scaled or edited images, offloaded files, animated PNG, unsupported formats, and conversions where any output is not smaller are skipped. Back up and test on staging first. Limits: 25 MB and 24 megapixels per primary image. No external conversion requests.
+
 == Installation ==
 1. Upload the plugin ZIP in Plugins > Add New > Upload Plugin.
 2. Activate Altspresso - Media SEO Assistant.
@@ -66,6 +69,9 @@ Yes, for standard local image uploads. Open attachment details, select Rename me
 Absolutely. Change your mind anytime in Media SEO > Settings. Your saved key can also be removed.
 
 == Changelog ==
+= 0.8.0 =
+* Added separate Bulk Optimization page with built-in guide, search, format filters, quality settings, sequential WebP conversion and restoration.
+* Retains original files and thumbnails to protect existing URLs.
 = 0.7.1 =
 * Updated plugin author to The Geekly Gal and linked the author portfolio at https://projects.thegeeklygal.com/.
 = 0.7.0 =
