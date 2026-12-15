@@ -2,9 +2,9 @@
 /**
  * Plugin Name: Altspresso - Media SEO Assistant
  * Description: Automatically generate image alt text, titles and descriptions, rename media files and convert new uploads to WebP. I got tired of typing alt text for every. single. image. And was I about to pay for another premium plugin just to automate it? Absolutely not. Less typing, more sipping.
- * Version: 0.7.0
- * Author: Promptuccino
- * Author URI: https://promptuccino.com/altspresso/
+ * Version: 0.7.1
+ * Author: The Geekly Gal
+ * Author URI: https://projects.thegeeklygal.com/
  * Plugin URI: https://promptuccino.com/altspresso/
  * Text Domain: altspresso
  * Requires PHP: 7.4
@@ -60,7 +60,7 @@ add_filter('plugin_action_links_'.plugin_basename(__FILE__),function($links){arr
 add_filter('plugin_row_meta',function($links,$file){if($file===plugin_basename(__FILE__))$links[]='<a href="https://buymeacoffee.com/thegeeklygal" target="_blank" rel="noopener noreferrer">Buy me a coffee</a>';return $links;},10,2);
 add_action('admin_enqueue_scripts',function($hook){$screen=get_current_screen();if($screen && ($hook==='toplevel_page_msa' || (isset($_GET['page']) && is_string($_GET['page']) && in_array(sanitize_key(wp_unslash($_GET['page'])),array('msa-settings','msa-guide','msa-bulk'),true))))wp_enqueue_style('msa-admin',plugins_url('admin.css',__FILE__),array(),'0.7.0');});
 function msa_header($heading,$subtitle){ ?>
-<div class="wrap msa-wrap"><div class="msa-hero"><span class="msa-kicker">ALTSPRESSO / A PROMPTUCCINO PRODUCT</span><h1><?php echo esc_html($heading); ?></h1><p><?php echo esc_html($subtitle); ?></p></div><nav class="msa-nav" aria-label="Plugin navigation"><a href="<?php echo esc_url(admin_url('admin.php?page=msa')); ?>">Overview</a><a href="<?php echo esc_url(admin_url('admin.php?page=msa-bulk')); ?>">Bulk Brewing</a><a href="<?php echo esc_url(admin_url('admin.php?page=msa-settings')); ?>">Settings</a><a href="<?php echo esc_url(admin_url('admin.php?page=msa-guide')); ?>">How to Use</a></nav><?php }
+<div class="wrap msa-wrap"><div class="msa-hero"><span class="msa-kicker">ALTSPRESSO / BY THE GEEKLY GAL</span><h1><?php echo esc_html($heading); ?></h1><p><?php echo esc_html($subtitle); ?></p></div><nav class="msa-nav" aria-label="Plugin navigation"><a href="<?php echo esc_url(admin_url('admin.php?page=msa')); ?>">Overview</a><a href="<?php echo esc_url(admin_url('admin.php?page=msa-bulk')); ?>">Bulk Brewing</a><a href="<?php echo esc_url(admin_url('admin.php?page=msa-settings')); ?>">Settings</a><a href="<?php echo esc_url(admin_url('admin.php?page=msa-guide')); ?>">How to Use</a></nav><?php }
 function msa_support(){ ?>
 <section class="msa-card msa-support"><div><span class="msa-kicker">THE VERY OPTIONAL COFFEE FUND</span><h2>Did I save you a tiny bit of sanity?</h2><p>If this little plugin made your day easier and you feel like supporting my questionable habit of turning minor inconveniences into side projects, you can buy me a coffee! It helps me keep building free WordPress tools. No pressure whatsoever. You get all the features either way. Seriously.</p></div><a class="button button-primary" href="https://buymeacoffee.com/thegeeklygal" target="_blank" rel="noopener noreferrer"><span class="dashicons dashicons-coffee" aria-hidden="true"></span> Buy me a coffee</a></section>
 <?php }
