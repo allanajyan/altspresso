@@ -3,7 +3,7 @@ Contributors: allanajyan
 Tags: alt text, image seo, media library, accessibility, ai
 Requires at least: 6.0
 Requires PHP: 7.4
-Stable tag: 0.7.0
+Stable tag: 0.7.1
 Donate link: https://buymeacoffee.com/thegeeklygal
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -66,6 +66,8 @@ Yes, for standard local image uploads. Open attachment details, select Rename me
 Absolutely. Change your mind anytime in Media SEO > Settings. Your saved key can also be removed.
 
 == Changelog ==
+= 0.7.1 =
+* Updated plugin author to The Geekly Gal and linked the author portfolio at https://projects.thegeeklygal.com/.
 = 0.7.0 =
 * Added opt-in local WebP conversion for new JPEG and PNG uploads, quality controls, original retention, compatibility checks and safe fallback.
 * Added conversion status and file size comparison in attachment details.
