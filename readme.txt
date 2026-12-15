@@ -1,9 +1,9 @@
-=== Altspresso – Media SEO Assistant ===
+=== Altspresso - Media SEO Assistant ===
 Contributors: allanajyan
 Tags: alt text, image seo, media library, accessibility, ai
 Requires at least: 6.0
 Requires PHP: 7.4
-Stable tag: 0.6.7
+Stable tag: 0.7.0
 Donate link: https://buymeacoffee.com/thegeeklygal
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -15,7 +15,7 @@ Hi! I am a WordPress girlie, SEO enthusiast, and professional coffee consumer. S
 
 So naturally, instead of spending five minutes typing alt text, I went on an entire side quest and made a plugin. Very on brand for me.
 
-Altspresso – Media SEO Assistant takes some of that repetitive image metadata work off your plate. No plugin subscription. No mandatory AI. Just a little more time for coffee (or the other seventeen tabs you have open).
+Altspresso - Media SEO Assistant takes some of that repetitive image metadata work off your plate. No plugin subscription. No mandatory AI. Just a little more time for coffee (or the other seventeen tabs you have open).
 
 Pick your brew:
 
@@ -34,9 +34,12 @@ Generated text needs human review, particularly for accessibility and decorative
 
 Did I save you a tiny bit of sanity? If you feel like supporting my habit of turning minor inconveniences into side projects, you can [buy me a coffee](https://buymeacoffee.com/thegeeklygal). No pressure! Donations are optional and do not unlock or restrict any features.
 
+== Image Optimization ==
+Enable Image Optimization in Altspresso Settings to convert eligible new JPEG and PNG uploads to WebP on your own server. Choose 50-100% quality (85% default). Conversion is off by default and runs independently of AI and metadata automation. Existing media is unchanged. Animated PNG and other formats are skipped. The converter retains originals by default, using additional disk space; retained copies are not automatically deleted with attachments. If you disable retention, original new uploads are removed only after a smaller valid WebP is produced. Conversion may remove embedded metadata or change color profiles. Back up important images. Conversion requires WebP support and is limited to 25 MB and 24 megapixels per image. Unsupported, larger or failed outputs fall back to the original upload.
+
 == Installation ==
 1. Upload the plugin ZIP in Plugins > Add New > Upload Plugin.
-2. Activate Altspresso – Media SEO Assistant.
+2. Activate Altspresso - Media SEO Assistant.
 3. Custom mode works immediately. Open Altspresso > Settings to customize templates or enable optional AI.
 4. If using AI, choose a provider, save its API key and vision model, then test the saved connection. Otherwise, use descriptive filenames before uploading.
 5. Review Settings, then upload images or use the Media Library controls.
@@ -63,6 +66,9 @@ Yes, for standard local image uploads. Open attachment details, select Rename me
 Absolutely. Change your mind anytime in Media SEO > Settings. Your saved key can also be removed.
 
 == Changelog ==
+= 0.7.0 =
+* Added opt-in local WebP conversion for new JPEG and PNG uploads, quality controls, original retention, compatibility checks and safe fallback.
+* Added conversion status and file size comparison in attachment details.
 = 0.6.7 =
 * Updated plugin author branding to Promptuccino and linked the author to the official Altspresso page.
 = 0.6.6 =
