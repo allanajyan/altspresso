@@ -10,3 +10,5 @@
  b.on('click',function(){if(dirty){show('Save changes before testing.','');return;}b.prop('disabled',true);show('Testing connection...','');$.post(msaProviders.url,{action:'msa_test_ai',nonce:msaProviders.nonce}).done(function(r){if(!dirty)show(r&&r.data&&r.data.message?r.data.message:'Unexpected response.',r&&r.success?'success':'error');}).fail(function(x){var r=x.responseJSON;if(!dirty)show(r&&r.data&&r.data.message?r.data.message:'Connection test failed.','error');}).always(function(){b.prop('disabled',false);});});
  sync();
 });})(jQuery);
+
+(function($){$(function(){var toggle=$('#msa-webp-toggle'),fields=$('#msa-webp-fields'),quality=$('#msa-webp-quality');function sync(){fields.prop('hidden',!toggle.prop('checked'));$('#msa-webp-quality-value').text(quality.val());}toggle.on('change',sync);quality.on('input change',sync);sync();});})(jQuery);
