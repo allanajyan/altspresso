@@ -40,7 +40,7 @@ Choose Gemini, OpenRouter, Groq, OpenAI, Claude, Grok or Mistral AI in Settings.
 
 ## How to install
 
-1. [Download Altspresso v0.6.7 ZIP](https://github.com/allanajyan/altspresso/archive/refs/heads/download-v0.6.7.zip) (development preview).
+1. [Download Altspresso v0.8.0 ZIP](https://github.com/allanajyan/altspresso/archive/refs/heads/download-v0.6.7.zip) (development preview).
 2. In WordPress, go to **Plugins → Add New → Upload Plugin** and upload the ZIP.
 3. Activate Altspresso.
 4. Custom mode is ready immediately. Open **Altspresso → Settings** if you want to customize templates or enable AI.
@@ -91,3 +91,7 @@ Made with caffeine, curiosity and too many open tabs. By The Geekly Gal.
 ## Image Optimization
 
 Enable Image Optimization in Altspresso Settings to convert eligible new JPEG and PNG uploads to WebP on your own server. Choose 50-100% quality (85% default). Conversion is off by default and runs independently of AI and metadata automation. Existing media is unchanged. Animated PNG and other formats are skipped. The converter retains originals by default, using additional disk space; retained copies are not automatically deleted with attachments. If you disable retention, original new uploads are removed only after a smaller valid WebP is produced. Conversion may remove embedded metadata or change color profiles. Back up important images. Conversion requires WebP support and is limited to 25 MB and 24 megapixels per image. Unsupported, larger or failed outputs fall back to the original upload.
+
+## Bulk Optimization
+
+Bulk Optimization converts eligible existing local JPEG and PNG attachments and their registered thumbnails to WebP one at a time. Open Altspresso > Bulk Optimization for the built-in guide, filters, quality control, progress and Restore Original action. Existing attachment IDs and SEO text are preserved. Original files and thumbnails are always retained; older embedded URLs still serve the old format. Restoration is available only when attachment paths and metadata have not changed since conversion. Restoring also retains WebP files to protect newer URLs. This reduces primary image file size, not disk usage. Scaled or edited images, offloaded files, animated PNG, unsupported formats, and conversions where any output is not smaller are skipped. Back up and test on staging first. Limits: 25 MB and 24 megapixels per primary image. No external conversion requests.
