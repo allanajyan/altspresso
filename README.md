@@ -3,7 +3,7 @@
 **Your little WordPress media SEO assistant.**  
 *Less typing. More sipping.*
 
-A free, open-source plugin from the [Promptuccino](https://promptuccino.com/altspresso/) café.
+A free, open-source plugin by [The Geekly Gal](https://projects.thegeeklygal.com/). [Official plugin website](https://promptuccino.com/altspresso/).
 
 ## So... why does this exist?
 
@@ -68,7 +68,7 @@ Edit filenames directly in the Bulk Brewing table, select the changed images, th
 - AI mode sends supported image data and a prompt to the selected provider. API keys are stored server-side in WordPress options, not encrypted at rest.
 - Bulk Brewing supports custom templates or opt-in AI, one image at a time. The native Media Library list bulk action remains local.
 - Rename local image files from attachment details. Old files remain on disk to preserve existing URLs; this uses extra storage. Offloaded media and edited-image backups are not supported.
-- Current version: **0.7.0: development preview**, not yet a tested production release.
+- Current version: **0.7.1: development preview**, not yet a tested production release.
 
 See [readme.txt](readme.txt) for detailed documentation, external service disclosures and changelog. See the external services section of readme.txt for provider-specific terms and privacy information.
 
@@ -86,7 +86,7 @@ No pressure. No locked features. No plugin subscription.
 
 GPL v2 or later, as declared by the plugin. See [LICENSE](LICENSE).
 
-Made with caffeine, curiosity and too many open tabs. A Promptuccino product.
+Made with caffeine, curiosity and too many open tabs. By The Geekly Gal.
 
 ## Image Optimization
 
