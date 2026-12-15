@@ -40,7 +40,7 @@ function msa_provider_settings(){ ?>
 }
 add_action('admin_enqueue_scripts',function(){
  if(!current_user_can('manage_options')||($_GET['page']??'')!=='msa-settings')return;
- wp_enqueue_script('msa-providers',plugins_url('../assets/providers.js',__FILE__),array('jquery'),'0.6.5',true);
+ wp_enqueue_script('msa-providers',plugins_url('../assets/providers.js',__FILE__),array('jquery'),'0.7.0',true);
  wp_localize_script('msa-providers','msaProviders',array('url'=>admin_url('admin-ajax.php'),'nonce'=>wp_create_nonce('msa_test_ai')));
 });
 function msa_provider_request($bytes,$mime,$test=false){
