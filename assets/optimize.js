@@ -16,7 +16,7 @@ $(function(){
   var done=0,success=0,failed=0,saved=0,q=quality.val();
   busy=true;stop=false;var controls=$('.msa-opt-select:enabled,.msa-opt-restore:enabled,#msa-opt-all,#msa-opt-quality,.msa-bulk-filters :input:enabled');controls.prop('disabled',true);start.prop('disabled',true);cancel.prop('hidden',false).prop('disabled',false);
   function report(){progress.text(done+' / '+rows.length+' processed · '+success+' successful · '+failed+' skipped or failed · '+(saved/1024/1024).toFixed(2)+' MB primary file size reduction (not disk savings)');}
-  function finish(){busy=false;controls.prop('disabled',false);$('.msa-opt-select[data-complete="1"]').prop('disabled',true).prop('checked',false);$('.msa-opt-restore[data-restore="0"]').prop('disabled',true);$('.msa-opt-restore[data-restore="1"]').prop('disabled',false);cancel.prop('hidden',true);refresh();report();if(stop)progress.append(document.createTextNode(' · Stopped'));}
+  function finish(){busy=false;controls.prop('disabled',false);$('.msa-opt-select[data-complete="1"]').prop('disabled',true).prop('checked',false);$('.msa-opt-select[data-complete="0"]').prop('disabled',start.attr('data-supported')!=='1');$('.msa-opt-restore[data-restore="0"]').prop('disabled',true);$('.msa-opt-restore[data-restore="1"]').prop('disabled',false);cancel.prop('hidden',true);refresh();report();if(stop)progress.append(document.createTextNode(' · Stopped'));}
   function next(){
    if(stop||done>=rows.length){finish();return;}
    var row=$(rows[done]),status=row.find('.msa-opt-status');status.text(mode==='restore'?'Restoring...':'Optimizing...').removeClass('msa-bulk-error');
